@@ -1,7 +1,7 @@
 # virtnumber
 
 Official JavaScript and TypeScript client for the [Virtnumber](https://www.virtnumber.com) API.
-Rent phone numbers in 14 countries, read the SMS they receive and send SMS from your own
+Rent phone numbers, read the SMS they receive and send SMS from your own
 backend: Node.js, Next.js, Express, NestJS, Bun, Deno or edge functions.
 
 - No dependencies: uses the built-in `fetch`.
