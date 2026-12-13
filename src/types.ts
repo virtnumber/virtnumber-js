@@ -64,8 +64,6 @@ export interface Message {
   to: string;
   text: string;
   receivedAt: string | null;
-  /** Numeric codes found in the text. */
-  codes: string[];
 }
 
 export interface MessageList {
